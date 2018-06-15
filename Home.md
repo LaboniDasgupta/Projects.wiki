@@ -1,1 +1,1 @@
-It is a simple project. Code is given in next page
+Here you can get the codes of my projects
